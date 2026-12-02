@@ -1,0 +1,68 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: integration-delivery
+  artifacthub.io/license: GPL-3.0-only
+  artifacthub.io/links: |
+    - name: source
+      url: https://github.com/caas-team/GoKubeDownscaler
+    - name: support
+      url: https://github.com/caas-team/GoKubeDownscaler/issues
+    - name: website
+      url: https://kube-downscaler.io
+    - name: community
+      url: https://inviter.co/kube-downscaler
+  artifacthub.io/signKey: |
+    fingerprint: F4B1EC1EE0717E39230556C1AF7D6111431090B4
+    url: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/deployments/chart/signing-key.asc
+apiVersion: v2
+appVersion: 1.4.4
+description: A Helm chart for deploying the go-kube-downscaler, a controller that
+  automatically scales Kubernetes workloads down to zero during inactive periods to
+  optimize cloud costs.
+home: https://kube-downscaler.io
+icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
+keywords:
+- - kube-downscaler
+- - go
+- - downscaling
+- - cost-optimization
+- - autoscaling
+maintainers:
+- - email: jonathan.mayer@telekom.de
+  name: jonathan-mayer
+  url: https://github.com/jonathan-mayer
+- - email: jan.taeuber@telekom.de
+  name: JTaeuber
+  url: https://github.com/JTaeuber
+- - email: samuel-esp@hotmail.it
+  name: samuel-esp
+  url: https://github.com/samuel-esp
+name: go-kube-downscaler
+sources:
+- - https://github.com/caas-team/GoKubeDownscaler
+type: application
+version: 1.4.4
+
+...
+files:
+  go-kube-downscaler-1.4.4.tgz: sha256:deec797461b70fe9307c1c8e88affa592f08d7203d4d2781c98b9e73d5ddd377
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrEIaGCRCvfWERQxCQtEUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnzTAPTCnQ63/+0ebYFmIefWc/HyYgJqlZdQyucGwDmnoW
+IQT0sewe4HF+OSMFVsGvfWERQxCQtAAAEqUP/Atnbty1be/Rj8Csd0WejZS/AelJ
+dWuIoa6qRLF3qiwvbI7LjSccrk3yr5k+iDVHXmG+B6J7N4Sf7kzRKV8XdfCwXwUl
+inAKPwr3Sb4Y+BI9qbBqAkalPUQaP55nT/xoVylqEsBGCjOFvrg89ZMrGhkJsPqD
+Topme2DfcpkEBIdvr+hq/3EG+97GItIxyy2zRdsGynY0IpfPyW1UECpBfDemGGzk
+yDFp8XtEZpXHT8B/ILSaAteKGLu0Kn2PK4Njx7AXQP9c4ReH+k1yhiuzm0IdE2PQ
+abNeE7Re4piOMJ4v1KSyvmdB+mw0a+Ct90G/quVoWDton5HZY02IwfB7iaVHljFj
+2cXGHu2m2Qmyr12wS73yI1ZP+E02pKGLd1M08m930KmPrPpEkfyccayq4fjiQunJ
+ZHP+dt61ZQtRLFoUHP1iICcfHWpQLLhZhk540QdDImV9ArfmTNv2q1wQ5M+LVlEG
+x46ciPMLJ3seZU3urihI0h8nz7XgsME2V25S6VMV2+ummi8LoxtJaxOf4SuBxHy2
+52RT5QA5m/mF995IfILuBlG0FMZt002Sw4UZPoOxl9DTpLYp1QpCG2s+hbmphs7x
+iD7qXAiWh0/IWNpjPDGnwHMmz5gcNHPXO7Exln9RL4rWjoQUw9gBAgAFSEP0Kmz/
+fp0vbPqBs853A96D
+-----END PGP SIGNATURE-----

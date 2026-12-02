@@ -3,7 +3,7 @@ entries:
   caas-demoapp:
   - apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-11-12T18:14:47.727349646Z"
+    created: "2026-12-02T20:59:23.362135143Z"
     description: CaaS Demoapp
     digest: 163cfa599421a06801e049b6ed87ed5ae13498aa50a4fe87ca452633a3c9a1c6
     home: https://caas.telekom.de
@@ -39,8 +39,55 @@ entries:
         fingerprint: F4B1EC1EE0717E39230556C1AF7D6111431090B4
         url: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/deployments/chart/signing-key.asc
     apiVersion: v2
+    appVersion: 1.4.4
+    created: "2026-12-02T20:59:23.37829152Z"
+    description: A Helm chart for deploying the go-kube-downscaler, a controller that
+      automatically scales Kubernetes workloads down to zero during inactive periods
+      to optimize cloud costs.
+    digest: deec797461b70fe9307c1c8e88affa592f08d7203d4d2781c98b9e73d5ddd377
+    home: https://kube-downscaler.io
+    icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
+    keywords:
+    - kube-downscaler
+    - go
+    - downscaling
+    - cost-optimization
+    - autoscaling
+    maintainers:
+    - email: jonathan.mayer@telekom.de
+      name: jonathan-mayer
+      url: https://github.com/jonathan-mayer
+    - email: jan.taeuber@telekom.de
+      name: JTaeuber
+      url: https://github.com/JTaeuber
+    - email: samuel-esp@hotmail.it
+      name: samuel-esp
+      url: https://github.com/samuel-esp
+    name: go-kube-downscaler
+    sources:
+    - https://github.com/caas-team/GoKubeDownscaler
+    type: application
+    urls:
+    - https://caas-team.github.io/helm-charts/go-kube-downscaler/go-kube-downscaler-1.4.4.tgz
+    version: 1.4.4
+  - annotations:
+      artifacthub.io/category: integration-delivery
+      artifacthub.io/license: GPL-3.0-only
+      artifacthub.io/links: |
+        - name: source
+          url: https://github.com/caas-team/GoKubeDownscaler
+        - name: support
+          url: https://github.com/caas-team/GoKubeDownscaler/issues
+        - name: website
+          url: https://kube-downscaler.io
+        - name: community
+          url: https://inviter.co/kube-downscaler
+      artifacthub.io/signKey: |
+        fingerprint: F4B1EC1EE0717E39230556C1AF7D6111431090B4
+        url: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/deployments/chart/signing-key.asc
+    apiVersion: v2
     appVersion: 1.4.3
-    created: "2026-11-12T18:14:47.741992691Z"
+    created: "2026-12-02T20:59:23.376313081Z"
     description: A Helm chart for deploying the go-kube-downscaler, a controller that
       automatically scales Kubernetes workloads down to zero during inactive periods
       to optimize cloud costs.
@@ -87,7 +134,7 @@ entries:
         url: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/deployments/chart/signing-key.asc
     apiVersion: v2
     appVersion: 1.4.2
-    created: "2026-11-12T18:14:47.740958477Z"
+    created: "2026-12-02T20:59:23.375302423Z"
     description: A Helm chart for deploying the go-kube-downscaler, a controller that
       automatically scales Kubernetes workloads down to zero during inactive periods
       to optimize cloud costs.
@@ -134,7 +181,7 @@ entries:
         url: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/deployments/chart/signing-key.asc
     apiVersion: v2
     appVersion: 1.4.1
-    created: "2026-11-12T18:14:47.739855144Z"
+    created: "2026-12-02T20:59:23.374216763Z"
     description: A Helm chart for deploying the go-kube-downscaler, a controller that
       automatically scales Kubernetes workloads down to zero during inactive periods
       to optimize cloud costs.
@@ -181,7 +228,7 @@ entries:
         url: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/deployments/chart/signing-key.asc
     apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-11-12T18:14:47.73779775Z"
+    created: "2026-12-02T20:59:23.373098939Z"
     description: A Helm chart for deploying the go-kube-downscaler, a controller that
       automatically scales Kubernetes workloads down to zero during inactive periods
       to optimize cloud costs.
@@ -213,7 +260,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: 1.3.4
-    created: "2026-11-12T18:14:47.736744631Z"
+    created: "2026-12-02T20:59:23.371978956Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: 33508933960bcaed856389aa9e21bd291efd51a7cbe836ba9796b63cc1e76f5d
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
@@ -237,7 +284,7 @@ entries:
     version: 1.3.4
   - apiVersion: v2
     appVersion: 1.3.3
-    created: "2026-11-12T18:14:47.735909219Z"
+    created: "2026-12-02T20:59:23.370100511Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: 43fa89bd17f83e3a308673535b2c5e4006e26f79e521cadf46aaad5b0a2cde65
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
@@ -261,7 +308,7 @@ entries:
     version: 1.3.3
   - apiVersion: v2
     appVersion: 1.3.2
-    created: "2026-11-12T18:14:47.735057497Z"
+    created: "2026-12-02T20:59:23.369296273Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: 4e7823088c6c65be1450e5959d0e23772dcdf6abff21cfd35fea884f70910c9f
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
@@ -285,7 +332,7 @@ entries:
     version: 1.3.2
   - apiVersion: v2
     appVersion: 1.3.1
-    created: "2026-11-12T18:14:47.734230721Z"
+    created: "2026-12-02T20:59:23.368464651Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: 952fa16aa684c75c949402ab822571b0766b3c8cf23ffcbb4e78506dd00eb96e
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
@@ -309,7 +356,7 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: dev
-    created: "2026-11-12T18:14:47.73342821Z"
+    created: "2026-12-02T20:59:23.367789429Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: d625fb66999a37a83c3fd73829df4fdb6e5ee2a856b6fff9c7d6a237875d2983
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
@@ -333,7 +380,7 @@ entries:
     version: 1.3.1-dev
   - apiVersion: v2
     appVersion: 1.3.0
-    created: "2026-11-12T18:14:47.732628746Z"
+    created: "2026-12-02T20:59:23.367146025Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: 0686cf189e71392cf7acebb6076eddb8bd1500f3cbbeb070656c56686ca9dbf9
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
@@ -357,7 +404,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: 1.2.1
-    created: "2026-11-12T18:14:47.731295373Z"
+    created: "2026-12-02T20:59:23.366401491Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: aaf76ee97062fc775281c434e4b4cf19f1885ec75111e047811559739e03298c
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
@@ -381,7 +428,7 @@ entries:
     version: 1.2.1
   - apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-11-12T18:14:47.730420517Z"
+    created: "2026-12-02T20:59:23.366035773Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: f740484f5f8644923344fd6d49d8c0843c60c2c7c1947f9969dab3937e2d5b30
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
@@ -405,7 +452,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: dev
-    created: "2026-11-12T18:14:47.729981467Z"
+    created: "2026-12-02T20:59:23.365697649Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: ec7b2213faad20574891a01a35634e7526a096bc047bb88cd232d0c0192fd32a
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/logo/kubedownscaler.svg
@@ -429,7 +476,7 @@ entries:
     version: 1.2.0-dev
   - apiVersion: v2
     appVersion: 1.1.1
-    created: "2026-11-12T18:14:47.729616975Z"
+    created: "2026-12-02T20:59:23.365305497Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: 6a3c5980e35c975e62c274a3f1c9854c74df9b090a4e91da5123975444b5389b
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/deployments/chart/icon.svg
@@ -453,7 +500,7 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-11-12T18:14:47.729215805Z"
+    created: "2026-12-02T20:59:23.36447212Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: 4af86219b2b5f76b79de9bfcdc68728b4a82d15eb2aa5a1fc504acfac289be31
     icon: https://raw.githubusercontent.com/caas-team/GoKubeDownscaler/refs/heads/main/deployments/chart/icon.svg
@@ -477,7 +524,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.0.3
-    created: "2026-11-12T18:14:47.728807412Z"
+    created: "2026-12-02T20:59:23.363509661Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: 6337bb0a9dc4acb762e31f9f6fcf6c608722cbaffc4384a42705049baf89c28e
     name: go-kube-downscaler
@@ -487,7 +534,7 @@ entries:
     version: 1.0.3
   - apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-11-12T18:14:47.728435516Z"
+    created: "2026-12-02T20:59:23.363142055Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: b5cf3cd5c58d7235fae7b3e648c5bb54d0c303d16b28d7e8833a8db46c86df90
     name: go-kube-downscaler
@@ -497,7 +544,7 @@ entries:
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-11-12T18:14:47.728081615Z"
+    created: "2026-12-02T20:59:23.362824915Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: a16dc47401047913f03eb2cd1aa8bfa20e5663991782bb8b70a3e59f0ef0e61f
     name: go-kube-downscaler
@@ -507,7 +554,7 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-11-12T18:14:47.727714789Z"
+    created: "2026-12-02T20:59:23.362468235Z"
     description: A Helm chart for deploying the go-kube-downscaler
     digest: 4fea362d93ac24e2957f839fa96dd0bfd12b59e925d37a2834997e1be6a4c425
     name: go-kube-downscaler
@@ -518,7 +565,7 @@ entries:
   py-kube-downscaler:
   - apiVersion: v2
     appVersion: 26.10.0
-    created: "2026-11-12T18:14:47.763398504Z"
+    created: "2026-12-02T20:59:23.39712017Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 0a391e9649078b4c87614977017d2698d5afc8e8f1b6f6b33d47bc5ef1e437f0
     name: py-kube-downscaler
@@ -528,7 +575,7 @@ entries:
     version: 0.3.13
   - apiVersion: v2
     appVersion: 26.4.0
-    created: "2026-11-12T18:14:47.762445452Z"
+    created: "2026-12-02T20:59:23.396264908Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 18142a1355018257a36b9bd8dda9891da2e20ce729f3f6934abfb6e8ee8b2b36
     name: py-kube-downscaler
@@ -538,7 +585,7 @@ entries:
     version: 0.3.12
   - apiVersion: v2
     appVersion: 26.2.1
-    created: "2026-11-12T18:14:47.76148722Z"
+    created: "2026-12-02T20:59:23.395270977Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 0abd4cd5707a22ec17dc0846f84e95aee3ffc459793b224b7466a861b0496b62
     name: py-kube-downscaler
@@ -548,7 +595,7 @@ entries:
     version: 0.3.11
   - apiVersion: v2
     appVersion: 26.2.0
-    created: "2026-11-12T18:14:47.760502189Z"
+    created: "2026-12-02T20:59:23.393197096Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 3b4078c2669aa1f49a9179974122df24d6bfce9fff35f4cb7f4fc539b06b040c
     name: py-kube-downscaler
@@ -558,7 +605,7 @@ entries:
     version: 0.3.10
   - apiVersion: v2
     appVersion: 26.1.0
-    created: "2026-11-12T18:14:47.770974636Z"
+    created: "2026-12-02T20:59:23.402802877Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: da3e2a0d3029e0bd3ba262fc668d215331f7f4838967098aabec95b3d355ddee
     name: py-kube-downscaler
@@ -568,7 +615,7 @@ entries:
     version: 0.3.9
   - apiVersion: v2
     appVersion: 25.11.0
-    created: "2026-11-12T18:14:47.769989895Z"
+    created: "2026-12-02T20:59:23.401988249Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: e2237f83cd5c8c8ade511fd5841cb9126f18940a6fbb0ae3b29b50393c41c0ad
     name: py-kube-downscaler
@@ -578,7 +625,7 @@ entries:
     version: 0.3.8
   - apiVersion: v2
     appVersion: 25.9.0
-    created: "2026-11-12T18:14:47.769014051Z"
+    created: "2026-12-02T20:59:23.401189377Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 55b0f4c48f97918bf1c699688518e2e11631f729389d59b8cf4a9b5deb333d91
     name: py-kube-downscaler
@@ -588,7 +635,7 @@ entries:
     version: 0.3.7
   - apiVersion: v2
     appVersion: 25.8.0
-    created: "2026-11-12T18:14:47.768020333Z"
+    created: "2026-12-02T20:59:23.400388667Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: c660aeb3a338a7a68692f1173b5fbcc5932636daa34c976ad059948383a9b64c
     name: py-kube-downscaler
@@ -598,7 +645,7 @@ entries:
     version: 0.3.6
   - apiVersion: v2
     appVersion: 25.7.0
-    created: "2026-11-12T18:14:47.766184473Z"
+    created: "2026-12-02T20:59:23.399577084Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 37524ee6f26ed88abc91a84166f5afd0bdd189750afa5877d97e4f036ad519a2
     name: py-kube-downscaler
@@ -608,7 +655,7 @@ entries:
     version: 0.3.5
   - apiVersion: v2
     appVersion: 25.6.0
-    created: "2026-11-12T18:14:47.765263531Z"
+    created: "2026-12-02T20:59:23.398727395Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: d216d7584a194a34f07c9b87c890512bc219ffad52340f9acbca868d972d022a
     name: py-kube-downscaler
@@ -618,7 +665,7 @@ entries:
     version: 0.3.4
   - apiVersion: v2
     appVersion: 25.4.0
-    created: "2026-11-12T18:14:47.764330466Z"
+    created: "2026-12-02T20:59:23.397926166Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 556f5f327c51ea76c09deee168d6ca08a35597122eb73c8809a0cdb49091e73f
     name: py-kube-downscaler
@@ -628,7 +675,7 @@ entries:
     version: 0.3.2
   - apiVersion: v2
     appVersion: 25.3.1
-    created: "2026-11-12T18:14:47.759527146Z"
+    created: "2026-12-02T20:59:23.392268391Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 3388a2855d47413111e20ff9b39a8c9d5134096d4cc999f0245941529a088cfd
     name: py-kube-downscaler
@@ -638,7 +685,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: 25.3.0
-    created: "2026-11-12T18:14:47.758552383Z"
+    created: "2026-12-02T20:59:23.391443424Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 1bddcd40e4d6e9508755751e1c2ebd1fdeb0de0726dcf601eb9b55f2e1b95ed2
     name: py-kube-downscaler
@@ -648,7 +695,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 25.2.0
-    created: "2026-11-12T18:14:47.74840443Z"
+    created: "2026-12-02T20:59:23.382910097Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 539cbf1cb703599bc76bd649d6a9d3b8ff8c57594eb280635e35f23a9e2ae401
     name: py-kube-downscaler
@@ -658,7 +705,7 @@ entries:
     version: 0.2.12
   - apiVersion: v2
     appVersion: 24.11.0
-    created: "2026-11-12T18:14:47.746994091Z"
+    created: "2026-12-02T20:59:23.382129119Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 9c709a74ef79acf59f2e6f9f685775950636d390c235279373629cbe21400c1e
     name: py-kube-downscaler
@@ -668,7 +715,7 @@ entries:
     version: 0.2.11
   - apiVersion: v2
     appVersion: 24.10.1
-    created: "2026-11-12T18:14:47.745481984Z"
+    created: "2026-12-02T20:59:23.381339982Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: b2ef8d60ed19517b894ee1388d603f75f81096945b26c83b8541155750b5b7d4
     name: py-kube-downscaler
@@ -678,7 +725,7 @@ entries:
     version: 0.2.10
   - apiVersion: v2
     appVersion: 24.10.0
-    created: "2026-11-12T18:14:47.756672388Z"
+    created: "2026-12-02T20:59:23.390589265Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: a095080a2718cac87517804617aaf05d096693770331fa3c66d2fcd8981639c1
     name: py-kube-downscaler
@@ -688,7 +735,7 @@ entries:
     version: 0.2.9
   - apiVersion: v2
     appVersion: 24.8.3
-    created: "2026-11-12T18:14:47.755734685Z"
+    created: "2026-12-02T20:59:23.389588163Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: e2c53d26ebd070b15b842e00edf7d17e4835f319324f4df228f9ddcba3ef68ff
     name: py-kube-downscaler
@@ -698,7 +745,7 @@ entries:
     version: 0.2.8
   - apiVersion: v2
     appVersion: 24.8.2
-    created: "2026-11-12T18:14:47.754815667Z"
+    created: "2026-12-02T20:59:23.388631799Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 19ad84e9e825ffb498210f9de9a895a514e6f99f600d46183cdcaa774ef63953
     name: py-kube-downscaler
@@ -708,7 +755,7 @@ entries:
     version: 0.2.7
   - apiVersion: v2
     appVersion: 24.8.1
-    created: "2026-11-12T18:14:47.753883394Z"
+    created: "2026-12-02T20:59:23.387843897Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 6d0c510a757b8c7ee6acd54ccbc37c6f494fc34fbaecd6764ad966a54f4c4a8a
     name: py-kube-downscaler
@@ -718,7 +765,7 @@ entries:
     version: 0.2.6
   - apiVersion: v2
     appVersion: 24.8.0
-    created: "2026-11-12T18:14:47.752931554Z"
+    created: "2026-12-02T20:59:23.38703833Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 65ece6df4fcc8cc8bd5ddd65b8b5c17059e2089c95894d9bc81389690d0dedb9
     name: py-kube-downscaler
@@ -728,7 +775,7 @@ entries:
     version: 0.2.5
   - apiVersion: v2
     appVersion: 24.7.1
-    created: "2026-11-12T18:14:47.752007066Z"
+    created: "2026-12-02T20:59:23.386192578Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 61ed2526e2e1885eb7e20ff295ae33572da3588a99c3e86aea376dc1f86b23bd
     name: py-kube-downscaler
@@ -738,7 +785,7 @@ entries:
     version: 0.2.4
   - apiVersion: v2
     appVersion: 24.7.0
-    created: "2026-11-12T18:14:47.751053503Z"
+    created: "2026-12-02T20:59:23.384583541Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 75ebcf711fb72f54dd3c02da66cc822dd917d86cd8baa26af42233cfb5486e1f
     name: py-kube-downscaler
@@ -748,7 +795,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: 24.5.2
-    created: "2026-11-12T18:14:47.749445457Z"
+    created: "2026-12-02T20:59:23.383728312Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 414ffc6a0376a3eb7aa7a3743f9da647fab640db6d45ca1fb7e765796837bcbf
     name: py-kube-downscaler
@@ -758,7 +805,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: 24.5.2
-    created: "2026-11-12T18:14:47.744514896Z"
+    created: "2026-12-02T20:59:23.380551633Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 857e128120b660e554db8a27558be26e21cb8d0620ed6de8a44a54b926162497
     name: py-kube-downscaler
@@ -768,7 +815,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: 24.5.0
-    created: "2026-11-12T18:14:47.743576081Z"
+    created: "2026-12-02T20:59:23.379760708Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: bbdc0efc2f220b545fd149f7c95379324da5ecff3a61232aedf847b288bbc572
     name: py-kube-downscaler
@@ -778,7 +825,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 24.4.0
-    created: "2026-11-12T18:14:47.742647816Z"
+    created: "2026-12-02T20:59:23.378876231Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 521606bd193db9fc106ef466e5d66535c66a192546ee15191518e988b373cc9f
     name: py-kube-downscaler
@@ -788,7 +835,7 @@ entries:
     version: 0.1.1
   - apiVersion: v2
     appVersion: 23.2.0
-    created: "2026-11-12T18:14:47.742335522Z"
+    created: "2026-12-02T20:59:23.378609165Z"
     description: A Helm chart for deploying py-kube-downscaler
     digest: 67a0c5a7567445c4289c2c6b9981356db3a2754862dd1e55c3cb8af23ffad46a
     name: py-kube-downscaler
@@ -801,7 +848,7 @@ entries:
       catalog.cattle.io/display-name: Rancher Metrics
     apiVersion: v2
     appVersion: 0.0.8
-    created: "2026-11-12T18:14:47.979231216Z"
+    created: "2026-12-02T20:59:23.611009235Z"
     dependencies:
     - name: caas-project-monitoring
       repository: oci://ghcr.io/caas-team/charts
@@ -831,7 +878,7 @@ entries:
       catalog.cattle.io/display-name: Rancher Metrics
     apiVersion: v2
     appVersion: 0.0.7
-    created: "2026-11-12T18:14:47.954877805Z"
+    created: "2026-12-02T20:59:23.583471191Z"
     dependencies:
     - name: caas-project-monitoring
       repository: oci://ghcr.io/caas-team/charts
@@ -861,7 +908,7 @@ entries:
       catalog.cattle.io/display-name: Rancher Metrics
     apiVersion: v2
     appVersion: 0.0.6
-    created: "2026-11-12T18:14:47.93080522Z"
+    created: "2026-12-02T20:59:23.558000974Z"
     dependencies:
     - name: caas-project-monitoring
       repository: oci://ghcr.io/caas-team/charts
@@ -891,7 +938,7 @@ entries:
       catalog.cattle.io/display-name: Rancher Metrics
     apiVersion: v2
     appVersion: 0.0.5
-    created: "2026-11-12T18:14:47.905406863Z"
+    created: "2026-12-02T20:59:23.531765628Z"
     dependencies:
     - name: caas-project-monitoring
       repository: oci://ghcr.io/caas-team/charts
@@ -921,7 +968,7 @@ entries:
       catalog.cattle.io/display-name: Rancher Metrics
     apiVersion: v2
     appVersion: 0.0.4
-    created: "2026-11-12T18:14:47.879370557Z"
+    created: "2026-12-02T20:59:23.505960141Z"
     dependencies:
     - name: caas-project-monitoring
       repository: oci://ghcr.io/caas-team/charts
@@ -951,7 +998,7 @@ entries:
       catalog.cattle.io/display-name: Rancher Metrics
     apiVersion: v2
     appVersion: 0.0.3
-    created: "2026-11-12T18:14:47.855612967Z"
+    created: "2026-12-02T20:59:23.481334121Z"
     dependencies:
     - name: caas-project-monitoring
       repository: oci://ghcr.io/caas-team/charts
@@ -981,7 +1028,7 @@ entries:
       catalog.cattle.io/display-name: Rancher Metrics
     apiVersion: v2
     appVersion: 0.0.2
-    created: "2026-11-12T18:14:47.830963843Z"
+    created: "2026-12-02T20:59:23.45696202Z"
     dependencies:
     - name: caas-project-monitoring
       repository: oci://ghcr.io/caas-team/charts
@@ -1011,7 +1058,7 @@ entries:
       catalog.cattle.io/display-name: Rancher Metrics
     apiVersion: v2
     appVersion: 0.0.1
-    created: "2026-11-12T18:14:47.803418674Z"
+    created: "2026-12-02T20:59:23.431186491Z"
     dependencies:
     - name: caas-project-monitoring
       repository: oci://ghcr.io/caas-team/charts
@@ -1037,4 +1084,4 @@ entries:
     urls:
     - https://caas-team.github.io/helm-charts/rancher-metrics/rancher-metrics-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-12T18:14:47.726227248Z"
+generated: "2026-12-02T20:59:23.361013258Z"
